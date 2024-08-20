@@ -6,4 +6,11 @@
 
 [Project Plan](https://github.com/Mamajin/ku-polls/wiki/Project-Plan)
 
+[[Iteration 1]]
+
+[[Iteration 2]]
+
+[[Iteration 3]]
+
+[[Iteration 4]]
 
