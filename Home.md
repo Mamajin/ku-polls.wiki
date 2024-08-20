@@ -1,6 +1,6 @@
 # Project Documentation
 
-[[Vision and Scope]]
+[Vision and Scope](https://github.com/Mamajin/ku-polls/wiki/Vision-Statement)
 
 [[Requirements]]
 
