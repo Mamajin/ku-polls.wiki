@@ -1,16 +1,18 @@
-# Project Documentation
+## Project Documentation
 
-[Vision and Scope](https://github.com/Mamajin/ku-polls/wiki/Vision-Statement)
+- [Vision and Scope](https://github.com/Mamajin/ku-polls/wiki/Vision-Statement)
 
-[Requirements](https://github.com/Mamajin/ku-polls/wiki/Requirements)
+- [Requirements](https://github.com/Mamajin/ku-polls/wiki/Requirements)
 
-[Project Plan](https://github.com/Mamajin/ku-polls/wiki/Project-Plan)
+- [Project Plan](https://github.com/Mamajin/ku-polls/wiki/Project-Plan)
 
-[[Iteration 1]]
+## Iteration Plans
 
-[[Iteration 2]]
+- [[Iteration 1]]
 
-[[Iteration 3]]
+- [[Iteration 2]]
 
-[[Iteration 4]]
+- [[Iteration 3]]
+
+- [[Iteration 4]]
 
