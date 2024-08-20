@@ -1,3 +1,5 @@
+# KU Polls Requirements
+
 ## Functional Requirements
 1. Poll or survey questions have multiple choices where the respondent chooses one. 
 2. Each poll question can have its own specific start and end date (the polling period). If not specified, then a poll remains open indefinitely.
