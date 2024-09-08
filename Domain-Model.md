@@ -12,7 +12,7 @@ From the picture, It shows the domain model which consists of 4 entities:
 ## Iteration 3 Domain Model
 From the picture, It shows the domain model which consists of 4 entities:
 
-![image.png](https://cdn.discordapp.com/attachments/1114203359793131562/1280422160019488788/image.png?ex=66d80590&is=66d6b410&hm=f28095d3608fb60e5e1ea317766e66f3583ac06ea41df1f4a5e506134cdc0a61&)
+![image.png](https://media.discordapp.net/attachments/1272742975419453490/1282367706942935081/image.png?ex=66df197e&is=66ddc7fe&hm=cc66f6a3b8ccbe3e4d7d3df46f1b8864c6a26cf93352a667d7a9dd3968371e24&=&format=webp&quality=lossless&width=1346&height=759)
 
 - Question: Represents a poll question that users can vote on. It has attributes like question_text, pub_date, end_date etc. It has methods to check if the question is published, closed for voting etc.
 - Choice: Represents a choice or option that users can vote for in a poll question. It is related to a Question and has attributes like choice_text. It tracks the votes received via the related Vote model.
