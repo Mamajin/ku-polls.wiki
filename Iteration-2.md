@@ -1,7 +1,3 @@
-Here's a detailed GitHub Wiki for the **Iteration 2** of your `ku-polls` project:
-
----
-
 ### Iteration 2 Plan
 
 **Objective:**  
