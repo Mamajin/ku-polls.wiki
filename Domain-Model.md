@@ -1,1 +1,2 @@
+Iteration 3 Domain Model
 ![image.png](https://cdn.discordapp.com/attachments/1114203359793131562/1280422160019488788/image.png?ex=66d80590&is=66d6b410&hm=f28095d3608fb60e5e1ea317766e66f3583ac06ea41df1f4a5e506134cdc0a61&)
